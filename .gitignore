@@ -1,0 +1,10 @@
+﻿node_modules/
+__pycache__/
+*.pyc
+.env
+backend/data/raw/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/spectrograms/*
+!backend/spectrograms/.gitkeep
+backend/database/*.db
