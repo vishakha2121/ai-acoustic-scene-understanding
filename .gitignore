@@ -47711,39 +47711,3 @@ backend/spectrograms/*
 *.sqlite3
 backend/database/*.db
 
-# ==============================
-# Frontend / Node
-# ==============================
-node_modules/
-dist/
-build/
-.vite/
-coverage/
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
-
-# ==============================
-# IDE & Operating System
-# ==============================
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ==============================
-# Logs & Temporary Files
-# ==============================
-*.log
-logs/
-tmp/
-temp/
-*.tmp
-
-# ==============================
-# Jupyter Notebook
-# ==============================
-.ipynb_checkpoints/
-
-
